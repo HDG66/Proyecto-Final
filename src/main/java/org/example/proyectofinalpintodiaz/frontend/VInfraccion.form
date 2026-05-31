@@ -1,0 +1,1238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="org.example.proyectofinalpintodiaz.frontend.VInfraccion">
+  <grid id="27dc6" binding="MainPanel" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="2362" height="848"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="38c2" binding="SecondaryPanel" layout-manager="GridLayoutManager" row-count="24" column-count="17" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="2" bottom="2" right="0"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-12677963"/>
+          <foreground color="-16777216"/>
+        </properties>
+        <border type="etched"/>
+        <children>
+          <component id="12068" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="2" col-span="17" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="20" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Acta De Contactación"/>
+            </properties>
+          </component>
+          <component id="8f223" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="15" column="0" row-span="1" col-span="17" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Vehiculo"/>
+            </properties>
+          </component>
+          <component id="b6d5c" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="18" column="0" row-span="1" col-span="17" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Organización Estatal"/>
+            </properties>
+          </component>
+          <component id="14b8c" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="21" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Autoridad de Constatación"/>
+            </properties>
+          </component>
+          <component id="ceb9b" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="17" vsize-policy="0" hsize-policy="0" anchor="9" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Acta De Contactación"/>
+            </properties>
+          </component>
+          <component id="5971e" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Fecha de labrado:"/>
+            </properties>
+          </component>
+          <component id="f7743" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="7" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Importe:"/>
+            </properties>
+          </component>
+          <component id="5d3b1" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="6" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Infracción"/>
+            </properties>
+          </component>
+          <component id="174c1" class="javax.swing.JTextField" binding="jT1Infraccion">
+            <constraints>
+              <grid row="7" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2166273"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="99cba" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="9" column="0" row-span="1" col-span="2" vsize-policy="1" hsize-policy="1" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="-1" height="10"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Ruta"/>
+            </properties>
+          </component>
+          <component id="2f3dc" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="16" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Dominio:"/>
+            </properties>
+          </component>
+          <component id="3c18e" class="javax.swing.JTextField" binding="jT1Vehiculo">
+            <constraints>
+              <grid row="16" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1773825"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="631c9" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="19" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Nombre:"/>
+            </properties>
+          </component>
+          <component id="c1cfc" class="javax.swing.JTextField" binding="jT1Org">
+            <constraints>
+              <grid row="19" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708289"/>
+            </properties>
+          </component>
+          <component id="f8c8f" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="22" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Id Placa:"/>
+            </properties>
+          </component>
+          <component id="3c7c9" class="javax.swing.JTextField" binding="jT1Aut">
+            <constraints>
+              <grid row="22" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+            </properties>
+          </component>
+          <component id="7a92b" class="javax.swing.JButton" binding="enviarBtnActa">
+            <constraints>
+              <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="9" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1971460"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="f4262" class="javax.swing.JButton" binding="enviarBtnInfraccion">
+            <constraints>
+              <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="a2948" class="javax.swing.JTextField" binding="jT1Ruta">
+            <constraints>
+              <grid row="10" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1511169"/>
+            </properties>
+          </component>
+          <component id="76364" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="10" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Nombre:"/>
+            </properties>
+          </component>
+          <component id="73c46" class="javax.swing.JButton" binding="enviarBtnRuta">
+            <constraints>
+              <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="6aecf" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="12" column="0" row-span="1" col-span="17" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <font size="14" style="1"/>
+              <foreground color="-591617"/>
+              <text value="Conductor"/>
+            </properties>
+          </component>
+          <component id="4aeb2" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="13" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Nombre:"/>
+            </properties>
+          </component>
+          <component id="b866e" class="javax.swing.JTextField" binding="jT1Conductor">
+            <constraints>
+              <grid row="13" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2037253"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="7adbe" class="javax.swing.JButton" binding="enviarBtnConductor">
+            <constraints>
+              <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="d13ce" class="javax.swing.JButton" binding="enviarBtnVehiculo">
+            <constraints>
+              <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="6c1ff" class="javax.swing.JButton" binding="enviarBtnOrg">
+            <constraints>
+              <grid row="20" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="3a413" class="javax.swing.JButton" binding="enviarBtnAut">
+            <constraints>
+              <grid row="23" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Enviar"/>
+            </properties>
+          </component>
+          <component id="4bea" class="com.toedter.calendar.JDateChooser" binding="jDC1Acta" custom-create="true">
+            <constraints>
+              <grid row="3" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="10"/>
+              </grid>
+            </constraints>
+          </component>
+          <component id="30b69" class="javax.swing.JComboBox" binding="jCB1Acta">
+            <constraints>
+              <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="45ac5" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Infracción:"/>
+            </properties>
+          </component>
+          <component id="6db9e" class="javax.swing.JButton" binding="borrarBtnActa">
+            <constraints>
+              <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-2037253"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="d1cfd" class="javax.swing.JButton" binding="actualizarBtnActa">
+            <constraints>
+              <grid row="5" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="ef991" class="javax.swing.JButton" binding="mostrarUnoBtnActa">
+            <constraints>
+              <grid row="5" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="d1aa9" class="javax.swing.JButton" binding="mostrarTodosBtnActa">
+            <constraints>
+              <grid row="5" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="5b367" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Fecha de venta de pago:"/>
+            </properties>
+          </component>
+          <component id="dff1b" class="com.toedter.calendar.JDateChooser" binding="jDC2Acta" custom-create="true">
+            <constraints>
+              <grid row="3" column="5" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="10"/>
+              </grid>
+            </constraints>
+          </component>
+          <component id="ffe47" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Hora de labrado:"/>
+            </properties>
+          </component>
+          <component id="78b3f" class="javax.swing.JTextField" binding="jT3Acta">
+            <constraints>
+              <grid row="3" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1839361"/>
+            </properties>
+          </component>
+          <component id="102f9" class="javax.swing.JButton" binding="borrarBtnInfraccion">
+            <constraints>
+              <grid row="8" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="41dc7" class="javax.swing.JButton" binding="actualizarBtnInfraccion">
+            <constraints>
+              <grid row="8" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="d7092" class="javax.swing.JButton" binding="mostrarUnoBtnInfraccion">
+            <constraints>
+              <grid row="8" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="5c4db" class="javax.swing.JButton" binding="mostrarTodosBtnInfraccion">
+            <constraints>
+              <grid row="8" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="1852d" class="javax.swing.JButton" binding="borrarBtnAut">
+            <constraints>
+              <grid row="23" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="77361" class="javax.swing.JButton" binding="borrarBtnRuta">
+            <constraints>
+              <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="79cc4" class="javax.swing.JButton" binding="borrarBtnOrg">
+            <constraints>
+              <grid row="20" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="78ebe" class="javax.swing.JButton" binding="borrarBtnVehiculo">
+            <constraints>
+              <grid row="17" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="54dc" class="javax.swing.JButton" binding="borrarBtnConductor">
+            <constraints>
+              <grid row="14" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Borrar"/>
+            </properties>
+          </component>
+          <component id="f4a89" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="7" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Descripción:"/>
+            </properties>
+          </component>
+          <component id="a9866" class="javax.swing.JTextField" binding="jT2Infraccion">
+            <constraints>
+              <grid row="7" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+            </properties>
+          </component>
+          <component id="34f20" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="7" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Gravedad:"/>
+            </properties>
+          </component>
+          <component id="3d03c" class="javax.swing.JTextField" binding="jT3Infraccion">
+            <constraints>
+              <grid row="7" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1576961"/>
+            </properties>
+          </component>
+          <component id="3e700" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="10" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Km:"/>
+            </properties>
+          </component>
+          <component id="3a5ff" class="javax.swing.JTextField" binding="jT2Ruta">
+            <constraints>
+              <grid row="10" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+            </properties>
+          </component>
+          <component id="3a05" class="javax.swing.JButton" binding="actualizarBtnRuta">
+            <constraints>
+              <grid row="11" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="5a2f6" class="javax.swing.JButton" binding="mostrarUnoBtnRuta">
+            <constraints>
+              <grid row="11" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="635a" class="javax.swing.JButton" binding="mostrarTodosBtnRuta">
+            <constraints>
+              <grid row="11" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="c07cb" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="13" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Apellido:"/>
+            </properties>
+          </component>
+          <component id="4ba36" class="javax.swing.JTextField" binding="jT2Conductor">
+            <constraints>
+              <grid row="13" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2166529"/>
+            </properties>
+          </component>
+          <component id="247b" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="13" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Domicilio:"/>
+            </properties>
+          </component>
+          <component id="b3c0c" class="javax.swing.JTextField" binding="jT3Conductor">
+            <constraints>
+              <grid row="13" column="8" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708289"/>
+            </properties>
+          </component>
+          <component id="87cda" class="javax.swing.JButton" binding="actualizarBtnConductor">
+            <constraints>
+              <grid row="14" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="96f13" class="javax.swing.JButton" binding="mostrarUnoBtnConductor">
+            <constraints>
+              <grid row="14" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="ba3c0" class="javax.swing.JButton" binding="mostrarTodosBtnConductor">
+            <constraints>
+              <grid row="14" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="cb845" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="16" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Año de patentamiento:"/>
+            </properties>
+          </component>
+          <component id="8ec85" class="javax.swing.JTextField" binding="jT2Vehiculo">
+            <constraints>
+              <grid row="16" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1904897"/>
+            </properties>
+          </component>
+          <component id="22454" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="16" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Color:"/>
+            </properties>
+          </component>
+          <component id="e7946" class="javax.swing.JTextField" binding="jT3Vehiculo">
+            <constraints>
+              <grid row="16" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+            </properties>
+          </component>
+          <component id="ebabc" class="javax.swing.JButton" binding="actualizarBtnVehiculo">
+            <constraints>
+              <grid row="17" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="bf9c3" class="javax.swing.JButton" binding="mostrarUnoBtnVehiculo">
+            <constraints>
+              <grid row="17" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="2aebc" class="javax.swing.JButton" binding="mostrarTodosBtnVehiculo">
+            <constraints>
+              <grid row="17" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="396d4" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="19" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Localidad:"/>
+            </properties>
+          </component>
+          <component id="e6f5f" class="javax.swing.JTextField" binding="jT2Org">
+            <constraints>
+              <grid row="19" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708289"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="120fb" class="javax.swing.JButton" binding="actualizarBtnOrg">
+            <constraints>
+              <grid row="20" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="115" height="34"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="cd5cb" class="javax.swing.JButton" binding="mostrarUnoBtnOrg">
+            <constraints>
+              <grid row="20" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="6a923" class="javax.swing.JButton" binding="mostrarTodosBtnOrg">
+            <constraints>
+              <grid row="20" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="3188a" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="22" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-1511169"/>
+              <text value="Id Legajo:"/>
+            </properties>
+          </component>
+          <component id="56bc9" class="javax.swing.JTextField" binding="jT2Aut">
+            <constraints>
+              <grid row="22" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708289"/>
+            </properties>
+          </component>
+          <component id="aeafe" class="javax.swing.JButton" binding="actualizarBtnAut">
+            <constraints>
+              <grid row="23" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1905667"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Actualizar"/>
+            </properties>
+          </component>
+          <component id="d4642" class="javax.swing.JButton" binding="mostrarUnoBtnAut">
+            <constraints>
+              <grid row="23" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar uno"/>
+            </properties>
+          </component>
+          <component id="a0f29" class="javax.swing.JButton" binding="mostrarTodosBtnAut">
+            <constraints>
+              <grid row="23" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <font size="14" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Mostrar todos"/>
+            </properties>
+          </component>
+          <component id="eb85d" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Licencia:"/>
+            </properties>
+          </component>
+          <component id="22a87" class="javax.swing.JComboBox" binding="jCB2Acta">
+            <constraints>
+              <grid row="4" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="92cab" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Ruta:"/>
+            </properties>
+          </component>
+          <component id="f4e06" class="javax.swing.JComboBox" binding="jCB3Acta">
+            <constraints>
+              <grid row="4" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="38447" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Organizacion Estatal:"/>
+            </properties>
+          </component>
+          <component id="ce242" class="javax.swing.JComboBox" binding="jCB4Acta">
+            <constraints>
+              <grid row="4" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="fdda4" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="9" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Autoridad:"/>
+            </properties>
+          </component>
+          <component id="4679d" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="16" column="9" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Marca:"/>
+            </properties>
+          </component>
+          <component id="6505b" class="javax.swing.JComboBox" binding="jCB5Acta">
+            <constraints>
+              <grid row="4" column="11" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="2aa05" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="9" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Lugar:"/>
+            </properties>
+          </component>
+          <component id="badbd" class="javax.swing.JTextField" binding="jT4Acta">
+            <constraints>
+              <grid row="3" column="11" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+            </properties>
+          </component>
+          <component id="5d3a7" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="7" column="9" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Descuento:"/>
+            </properties>
+          </component>
+          <component id="3825" class="javax.swing.JTextField" binding="jT4Infraccion">
+            <constraints>
+              <grid row="7" column="11" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1970177"/>
+            </properties>
+          </component>
+          <component id="df6ba" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="4" column="12" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Vehiculo:"/>
+            </properties>
+          </component>
+          <component id="b44af" class="javax.swing.JComboBox" binding="jCB6Acta">
+            <constraints>
+              <grid row="4" column="13" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2233857"/>
+              <editable value="false"/>
+            </properties>
+          </component>
+          <component id="7d7c7" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="12" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Observaciones:"/>
+            </properties>
+          </component>
+          <component id="cb90a" class="javax.swing.JTextField" binding="jT5Acta">
+            <constraints>
+              <grid row="3" column="13" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+            </properties>
+          </component>
+          <component id="e052d" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="3" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="154b3" class="javax.swing.JTextField" binding="jT6Acta">
+            <constraints>
+              <grid row="3" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <minimum-size width="100" height="-1"/>
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+            </properties>
+          </component>
+          <component id="bfbc5" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="7" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="e4f54" class="javax.swing.JTextField" binding="jT5Infraccion">
+            <constraints>
+              <grid row="7" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="7e285" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="10" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="3525c" class="javax.swing.JTextField" binding="jT3Ruta">
+            <constraints>
+              <grid row="10" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1773825"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="13317" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="13" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="f92fd" class="javax.swing.JTextField" binding="jT4Conductor">
+            <constraints>
+              <grid row="13" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708033"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="2c981" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="16" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="80c65" class="javax.swing.JTextField" binding="jT5Vehiculo">
+            <constraints>
+              <grid row="16" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1774081"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="848b6" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="19" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="57b8b" class="javax.swing.JTextField" binding="jT3Org">
+            <constraints>
+              <grid row="19" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708289"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="67b" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="22" column="15" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Id:"/>
+            </properties>
+          </component>
+          <component id="6af1e" class="javax.swing.JTextField" binding="jT5Aut">
+            <constraints>
+              <grid row="22" column="16" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1708545"/>
+              <text value="Llenar despues"/>
+            </properties>
+          </component>
+          <component id="4ef2a" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="22" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-591617"/>
+              <foreground color="-591617"/>
+              <text value="Nombre:"/>
+            </properties>
+          </component>
+          <component id="7d1f7" class="javax.swing.JTextField" binding="jT3Aut">
+            <constraints>
+              <grid row="22" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2037253"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="217" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="22" column="9" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-591617"/>
+              <text value="Apellido:"/>
+            </properties>
+          </component>
+          <component id="2f86f" class="javax.swing.JTextField" binding="jT4Aut">
+            <constraints>
+              <grid row="22" column="11" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-2037253"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="67b76" class="javax.swing.JTextField" binding="jT4Vehiculo">
+            <constraints>
+              <grid row="16" column="11" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="100" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-1839874"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
