@@ -16,99 +16,146 @@ import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
+/*
+ Esta clase nos permite gestionar las:
+ Actas de constatación, Infracciones, Conductores, Vehículos, Rutas, Organizaciones Estatales y Autoridades de Constatación de la Base de Datos de db_infraccion.
+*/
+
 public class VInfraccion {
-    private JPanel MainPanel;
-    public JTextField jT1Infraccion;
-    public JTextField jT1Conductor;
-    public JTextField jT2Conductor;
-    public JTextField jT3Conductor;
-    public JTextField jT1Vehiculo;
-    public JTextField jT2Vehiculo;
-    public JTextField jT3Vehiculo;
-    public JTextField jT4Vehiculo;
-    public JTextField jT2Infraccion;
-    public JTextField jT3Infraccion;
-    public JTextField jT4Infraccion;
-    public JTextField jT1Ruta;
-    public JTextField jT2Ruta;
-    public JTextField jT1Org;
-    public JTextField jT2Org;
-    public JTextField jT1Aut;
-    public JTextField jT2Aut;
-    public JTextField jT1Acta;
-    public JTextField jT3Acta;
-    public JTextField jT4Acta;
-    public JTextField jT5Acta;
-    private JPanel SecondaryPanel;
-    private JButton enviarBtnActa;
-    private JButton borrarBtnActa;
-    private JButton enviarBtnInfraccion;
-    private JButton borrarBtnInfraccion;
-    private JButton enviarBtnRuta;
-    private JButton borrarBtnRuta;
-    private JButton enviarBtnConductor;
-    private JButton borrarBtnConductor;
-    private JButton enviarBtnVehiculo;
-    private JButton borrarBtnVehiculo;
-    private JButton enviarBtnOrg;
-    private JButton borrarBtnOrg;
-    private JButton enviarBtnAut;
-    private JButton borrarBtnAut;
-    private JButton actualizarBtnInfraccion;
-    private JButton mostrarUnoBtnInfraccion;
-    private JButton mostrarTodosBtnInfraccion;
-    private JButton actualizarBtnConductor;
-    private JButton mostrarUnoBtnConductor;
-    private JButton mostrarTodosBtnConductor;
-    public JTextField jT4Conductor;
-    private JButton actualizarBtnActa;
-    private JButton mostrarUnoBtnActa;
-    private JButton mostrarTodosBtnActa;
-    private JButton actualizarBtnVehiculo;
-    private JButton actualizarBtnOrg;
-    private JButton actualizarBtnAut;
-    private JButton mostrarUnoBtnRuta;
-    private JButton actualizarBtnRuta;
-    private JButton mostrarUnoBtnVehiculo;
-    private JButton mostrarUnoBtnOrg;
-    private JButton mostrarUnoBtnAut;
-    private JButton mostrarTodosBtnRuta;
-    private JButton mostrarTodosBtnVehiculo;
-    private JButton mostrarTodosBtnOrg;
-    private JButton mostrarTodosBtnAut;
-    public JTextField jT3Org;
-    public JTextField jT5Aut;
-    public JTextField jT5Vehiculo;
-    public JTextField jT3Ruta;
-    public JTextField jT5Infraccion;
-    public JTextField jT6Acta;
-    public JDateChooser jDC1Acta;
-    public JDateChooser jDC2Acta;
-    private JComboBox jCB1Acta;
-    private JComboBox jCB2Acta;
-    private JComboBox jCB3Acta;
-    private JComboBox jCB4Acta;
-    private JComboBox jCB5Acta;
-    private JComboBox jCB6Acta;
-    private JTextField jT3Aut;
-    private JTextField jT4Aut;
+    //Paneles:
+        private JPanel MainPanel;
+        private JPanel SecondaryPanel;
 
-    private void createUIComponents() {
-        jDC1Acta = new JDateChooser();
-        jDC2Acta = new JDateChooser();
-    }
+    //Acta:
+        //Campos de texto de Acta:
+        public JTextField jT1Acta;
+        public JTextField jT3Acta;
+        public JTextField jT4Acta;
+        public JTextField jT5Acta;
+        public JTextField jT6Acta;
 
-    private ActaDeContactacionServiceImpl actSer;
-    private AutoridadDeConstatacionServiceImpl autSer;
-    private ConductorServiceImpl contSer;
-    private LicenciasServiceImpl licSer;
-    private InfraccionServiceImpl infSer;
-    private MarcaServiceImpl marcSer;
-    private OrganizacionEstatalServiceImpl orgSer;
-    private RutaServiceImpl rutSer;
-    private TipoDeInfraccionServiceImpl tipInfSer;
-    private VehiculoServiceImpl vehiSer;
+        //Botones de Acta:
+        private JButton enviarBtnActa;
+        private JButton borrarBtnActa;
+        private JButton actualizarBtnActa;
+        private JButton mostrarUnoBtnActa;
+        private JButton mostrarTodosBtnActa;
 
+        //Date Chooser de Acta:
+        public JDateChooser jDC1Acta;
+        public JDateChooser jDC2Acta;
+
+        private void createUIComponents() {
+            jDC1Acta = new JDateChooser();
+            jDC2Acta = new JDateChooser();
+        }
+
+        //Combo box de Acta:
+        private JComboBox jCB1Acta;
+        private JComboBox jCB2Acta;
+        private JComboBox jCB3Acta;
+        private JComboBox jCB4Acta;
+        private JComboBox jCB5Acta;
+        private JComboBox jCB6Acta;
+
+    //Autoridad:
+        //Campos de texto de Autoridad:
+        public JTextField jT1Aut;
+        public JTextField jT2Aut;
+        public JTextField jT3Aut;
+        public JTextField jT4Aut;
+        public JTextField jT5Aut;
+
+        //Botones de Autoridad:
+        private JButton enviarBtnAut;
+        private JButton borrarBtnAut;
+        private JButton actualizarBtnAut;
+        private JButton mostrarUnoBtnAut;
+        private JButton mostrarTodosBtnAut;
+
+    //Conductor:
+        //Campos de texto de Conductor:
+        public JTextField jT1Conductor;
+        public JTextField jT2Conductor;
+        public JTextField jT3Conductor;
+        public JTextField jT4Conductor;
+
+        //Botones de Conductor:
+        private JButton enviarBtnConductor;
+        private JButton borrarBtnConductor;
+        private JButton actualizarBtnConductor;
+        private JButton mostrarUnoBtnConductor;
+        private JButton mostrarTodosBtnConductor;
+
+    //Infracciones:
+        //Campos de texto de Infracciones:
+        public JTextField jT1Infraccion;
+        public JTextField jT2Infraccion;
+        public JTextField jT3Infraccion;
+        public JTextField jT4Infraccion;
+        public JTextField jT5Infraccion;
+
+        //Botones de Infracciones:
+        private JButton enviarBtnInfraccion;
+        private JButton borrarBtnInfraccion;
+        private JButton actualizarBtnInfraccion;
+        private JButton mostrarUnoBtnInfraccion;
+        private JButton mostrarTodosBtnInfraccion;
+
+    //Organización:
+        //Campos de texto de Organización:
+        public JTextField jT1Org;
+        public JTextField jT2Org;
+        public JTextField jT3Org;
+
+        //Botones de Organización:
+        private JButton enviarBtnOrg;
+        private JButton borrarBtnOrg;
+        private JButton actualizarBtnOrg;
+        private JButton mostrarUnoBtnOrg;
+        private JButton mostrarTodosBtnOrg;
+
+    //Ruta:
+        //Campos de texto de Ruta:
+        public JTextField jT1Ruta;
+        public JTextField jT2Ruta;
+        public JTextField jT3Ruta;
+
+        //Botones de Ruta:
+        private JButton enviarBtnRuta;
+        private JButton borrarBtnRuta;
+        private JButton actualizarBtnRuta;
+        private JButton mostrarUnoBtnRuta;
+        private JButton mostrarTodosBtnRuta;
+
+    //Vehículo:
+        //Campos de texto de Vehículo:
+        public JTextField jT1Vehiculo;
+        public JTextField jT2Vehiculo;
+        public JTextField jT3Vehiculo;
+        public JTextField jT4Vehiculo;
+        public JTextField jT5Vehiculo;
+
+        //Botones de Vehículo:
+        private JButton enviarBtnVehiculo;
+        private JButton borrarBtnVehiculo;
+        private JButton actualizarBtnVehiculo;
+        private JButton mostrarUnoBtnVehiculo;
+        private JButton mostrarTodosBtnVehiculo;
+
+    //Servicios:
+        private ActaDeContactacionServiceImpl actSer;
+        private AutoridadDeConstatacionServiceImpl autSer;
+        private ConductorServiceImpl contSer;
+        private LicenciasServiceImpl licSer;
+        private InfraccionServiceImpl infSer;
+        private MarcaServiceImpl marcSer;
+        private OrganizacionEstatalServiceImpl orgSer;
+        private RutaServiceImpl rutSer;
+        private TipoDeInfraccionServiceImpl tipInfSer;
+        private VehiculoServiceImpl vehiSer;
+
+    //Es el constructor de la clase, el mismo inicializa los servicios, carga los ComboBoxes y configura los ActionListeners de la GUI
     public VInfraccion(ActaDeContactacionServiceImpl actSer, AutoridadDeConstatacionServiceImpl autSer, ConductorServiceImpl contSer, LicenciasServiceImpl licSer, InfraccionServiceImpl infSer, MarcaServiceImpl marcSer, OrganizacionEstatalServiceImpl orgSer, RutaServiceImpl rutSer, TipoDeInfraccionServiceImpl tipInfSer, VehiculoServiceImpl vehiSer) {
 
         this.actSer = actSer;
@@ -173,7 +220,6 @@ public class VInfraccion {
 
                         //Autoridad:
                         AutoridadDeConstatacion aut = (AutoridadDeConstatacion) jCB5Acta.getSelectedItem();
-                        aut = autSer.findById(id);
                         act.setAutoridadDeConstatacion(aut);
 
                         //Vehiculo:
@@ -941,6 +987,9 @@ public class VInfraccion {
             });
     }
 
+
+
+    //Aquí se inicializa el contexto de Spring Boot, se obtienen las instancias de los servicios necesarios y se crea la ventana principal del proyecto.
     public static void main(String[] args) {
 
         System.setProperty("java.awt.headless", "false");
@@ -973,100 +1022,96 @@ public class VInfraccion {
         frame.setVisible(true);
     }
 
-    private void cargarComboInfracciones() {
-        try {
-            DefaultComboBoxModel<Infraccion> model = new DefaultComboBoxModel<>();
+    //Metodos de ComboBox:
+    //Donde cargaremos todas las entidades registradas en la base de datos dentro de sus respectivos ComboBox, para posteriormente ingresar sus valores a la entidad de ActaDeContactacion.
+        private void cargarComboInfracciones() {
+            try {
+                DefaultComboBoxModel<Infraccion> model = new DefaultComboBoxModel<>();
 
-            List<Infraccion> lista = infSer.findAll();
+                List<Infraccion> lista = infSer.findAll();
 
-            for (Infraccion i : lista) {
-                model.addElement(i);
+                for (Infraccion i : lista) {
+                    model.addElement(i);
+                }
+                jCB1Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-            jCB1Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 
-    private void cargarComboLicencias() {
-        try {
-            DefaultComboBoxModel<Licencias> model = new DefaultComboBoxModel<>();
+        private void cargarComboLicencias() {
+            try {
+                DefaultComboBoxModel<Licencias> model = new DefaultComboBoxModel<>();
 
-            List<Licencias> lista = licSer.findAll();
+                List<Licencias> lista = licSer.findAll();
 
-            for (Licencias i : lista) {
-                model.addElement(i);
+                for (Licencias i : lista) {
+                    model.addElement(i);
+                }
+                jCB2Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-            jCB2Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 
         private void cargarComboRuta() {
-        try {
-            DefaultComboBoxModel<Ruta> model = new DefaultComboBoxModel<>();
+            try {
+                DefaultComboBoxModel<Ruta> model = new DefaultComboBoxModel<>();
 
-            List<Ruta> lista = rutSer.findAll();
+                List<Ruta> lista = rutSer.findAll();
 
-            for (Ruta i : lista) {
-                model.addElement(i);
+                for (Ruta i : lista) {
+                    model.addElement(i);
+                }
+                jCB3Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-            jCB3Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 
-    private void cargarComboOrganizacion() {
-        try {
-            DefaultComboBoxModel<OrganizacionEstatal> model = new DefaultComboBoxModel<>();
+        private void cargarComboOrganizacion() {
+            try {
+                DefaultComboBoxModel<OrganizacionEstatal> model = new DefaultComboBoxModel<>();
 
-            List<OrganizacionEstatal> lista = orgSer.findAll();
+                List<OrganizacionEstatal> lista = orgSer.findAll();
 
-            for (OrganizacionEstatal i : lista) {
-                model.addElement(i);
+                for (OrganizacionEstatal i : lista) {
+                    model.addElement(i);
+                }
+
+                jCB4Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-
-            jCB4Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 
-    private void cargarComboAutoridad() {
-        try {
-            DefaultComboBoxModel<AutoridadDeConstatacion> model = new DefaultComboBoxModel<>();
+        private void cargarComboAutoridad() {
+            try {
+                DefaultComboBoxModel<AutoridadDeConstatacion> model = new DefaultComboBoxModel<>();
 
-            List<AutoridadDeConstatacion> lista = autSer.findAll();
+                List<AutoridadDeConstatacion> lista = autSer.findAll();
 
-            for (AutoridadDeConstatacion i : lista) {
-                model.addElement(i);
+                for (AutoridadDeConstatacion i : lista) {
+                    model.addElement(i);
+                }
+                jCB5Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-            jCB5Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 
-    private void cargarComboVehiculo() {
-        try {
-            DefaultComboBoxModel<Vehiculo> model = new DefaultComboBoxModel<>();
+        private void cargarComboVehiculo() {
+            try {
+                DefaultComboBoxModel<Vehiculo> model = new DefaultComboBoxModel<>();
 
-            List<Vehiculo> lista = vehiSer.findAll();
+                List<Vehiculo> lista = vehiSer.findAll();
 
-            for (Vehiculo i : lista) {
-                model.addElement(i);
+                for (Vehiculo i : lista) {
+                    model.addElement(i);
+                }
+                jCB6Acta.setModel(model);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
             }
-            jCB6Acta.setModel(model);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
         }
-    }
 }
-
-//catch (Exception ex) {
-//    ex.printStackTrace();
-//    JOptionPane.showMessageDialog(null,
-//            "Error: " + ex.getMessage());
-//}
